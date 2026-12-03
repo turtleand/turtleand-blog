@@ -3,7 +3,7 @@ author: Turtleand
 pubDatetime: 2026-11-15T14:59:00Z
 title: "AI Is an Electric Bicycle. Keep Pedaling."
 slug: ai-electric-bicycle
-featured: true
+featured: false
 draft: false
 tags:
   - AI
