@@ -3,7 +3,7 @@ author: Turtleand
 pubDatetime: 2026-09-12T12:00:00Z
 title: "Alignment Should Be Part of Winning"
 slug: alignment-should-be-part-of-winning
-featured: true
+featured: false
 draft: false
 tags:
   - AI
