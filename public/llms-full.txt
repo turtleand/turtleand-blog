@@ -21,9 +21,9 @@ Something brushed his wrist. The loose end of a rope. He grabbed it, pulled his 
 
 ![Turtleand grasps the raft's trailing rope with one paw and the wet logs with the other as he climbs back aboard.](/assets/images/fourth-wave-rope-recovery.png)
 
-Suppose a colleague invites me to try the voice controls we’ve been building. I say I’m going to bed. The house understands me perfectly. It turns out the lights. At the other end of the table, someone is still reading.
+Suppose a colleague invites me to try the voice controls we’ve been building. I say I’m going to bed. My bedroom lamp goes out. So does the lamp above the open book in the next room.
 
-Until then, we’d been teaching the house to recognize the person speaking. The reader puts a finger between the pages and asks why going to bed in one room has to make it dark in another.
+We’d taught the house what to do when I went to bed. It took someone saying “I’m still reading” for us to realize we should have turned off only my light.
 
 Turtleand got the bow around in time for the fourth wave. The raft climbed, tipped, and settled. For a moment he could stand. Foam slid past him sideways. He looked up. Farther out, beyond what he had taken for the last breaker, a whole row of taller waves was rising. He reached down and drew the loose end of the rope within reach.
 
