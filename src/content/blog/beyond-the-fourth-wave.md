@@ -30,3 +30,5 @@ One change can set another in motion. When AI helps someone write a report in an
 Turtleand got the bow around in time for the fourth wave. The raft climbed, tipped, and settled. For a moment he could stand. Beside his foot, a ribbon of foam curled back the way he had come. He looked up. Farther out, beyond what he had taken for the last breaker, a whole row of taller waves was rising. He reached down and drew the loose end of the rope within reach.
 
 ![A curl of foam circles the small raft as Turtleand looks toward rows of taller waves on the horizon.](/assets/images/fourth-wave-horizon.png)
+
+![Seen from above, waves approach Turtleand's tiny raft from several directions and spiral down into a deep whirlpool.](/assets/images/fourth-wave-whirlpool-from-above.png)
