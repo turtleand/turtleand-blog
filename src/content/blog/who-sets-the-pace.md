@@ -10,9 +10,12 @@ tags:
   - work
   - reflection
 description: "A few people using AI can change what others expect of a whole team. AI can also help someone returning to the work decide what is worth learning."
+ogImage: /assets/images/who-sets-the-pace-red-queen.png
 ---
 
 _Finding Our Footing with AI, Part Two of Four. [Read Part One.](/posts/beyond-the-fourth-wave/)_
+
+![Turtleand runs beside the Red Queen on a moving belt while an AI guide lights up the next place to step.](/assets/images/who-sets-the-pace-red-queen.png)
 
 Most people can keep working exactly as they did last month and still find that expectations have changed.
 

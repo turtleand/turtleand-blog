@@ -13,6 +13,8 @@ URL: https://growth.turtleand.com/posts/who-sets-the-pace/
 
 _Finding Our Footing with AI, Part Two of Four. [Read Part One.](/posts/beyond-the-fourth-wave/)_
 
+![Turtleand runs beside the Red Queen on a moving belt while an AI guide lights up the next place to step.](/assets/images/who-sets-the-pace-red-queen.png)
+
 Most people can keep working exactly as they did last month and still find that expectations have changed.
 
 It only takes a few people to discover that AI can help them do something well in less time. Once others see the result, they may begin to count on getting it that quickly. Everyone else can be doing good work and still owe someone an explanation for how long it took.
