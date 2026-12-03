@@ -6,7 +6,7 @@
 
 # Beyond the Fourth Wave
 
-> Turtleand takes a raft through four breakers. What gives us a way back aboard when AI changes familiar work while we are away?
+> Turtleand sees breakers ahead of his raft. A voice-controlled home offers another way to ask what changes just outside our field of view.
 
 Published: 2026-12-02T15:00:00Z
 URL: https://growth.turtleand.com/posts/beyond-the-fourth-wave/
@@ -21,9 +21,9 @@ Something brushed his wrist. The loose end of a rope. He grabbed it, pulled his 
 
 ![Turtleand grasps the raft's trailing rope with one paw and the wet logs with the other as he climbs back aboard.](/assets/images/fourth-wave-rope-recovery.png)
 
-I think of that rope when I come back to work and find that AI has changed how we do something I knew well a month ago. I can spend the morning reading about everything I missed. What gets me back on my feet sooner is a colleague pulling up a familiar piece of work and showing me where their part in it has changed.
+Suppose a colleague invites me to try the voice controls we’ve been building. I say I’m going to bed. The house understands me perfectly. It turns out the lights. At the other end of the table, someone is still reading.
 
-One change can set another in motion. When AI makes a weekly report quick to write, a manager might ask for one every morning. The writer spends less time on each report. Across the hall, a colleague who has never used AI now starts every morning by checking one.
+Until then, we’d been teaching the house to recognize the person speaking. The reader puts a finger between the pages and asks why going to bed in one room has to make it dark in another.
 
 Turtleand got the bow around in time for the fourth wave. The raft climbed, tipped, and settled. For a moment he could stand. Foam slid past him sideways. He looked up. Farther out, beyond what he had taken for the last breaker, a whole row of taller waves was rising. He reached down and drew the loose end of the rope within reach.
 
