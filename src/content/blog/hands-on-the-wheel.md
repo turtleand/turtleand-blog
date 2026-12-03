@@ -10,9 +10,12 @@ tags:
   - human-agency
   - reflection
 description: "A route can be ready in seconds. A passenger may need a different entrance. What should an AI interface give us time to notice?"
+ogImage: /assets/images/hands-on-the-wheel-microcar.png
 ---
 
 _Finding Our Footing with AI, Part Three of Four. [Read Part Two.](/posts/who-sets-the-pace/)_
+
+![Side view of Turtleand at a small steering wheel, with a clear canopy arching over his shell and the motor behind him.](/assets/images/hands-on-the-wheel-microcar.png)
 
 An engine can turn thousands of times a minute while the driver's hands move a few inches. I like that about a steering wheel. I can take a corner at a pace that feels comfortable for the person sitting beside me.
 

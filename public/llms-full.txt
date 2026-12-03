@@ -13,6 +13,8 @@ URL: https://growth.turtleand.com/posts/hands-on-the-wheel/
 
 _Finding Our Footing with AI, Part Three of Four. [Read Part Two.](/posts/who-sets-the-pace/)_
 
+![Side view of Turtleand at a small steering wheel, with a clear canopy arching over his shell and the motor behind him.](/assets/images/hands-on-the-wheel-microcar.png)
+
 An engine can turn thousands of times a minute while the driver's hands move a few inches. I like that about a steering wheel. I can take a corner at a pace that feels comfortable for the person sitting beside me.
 
 I'd like that same freedom when I work with AI. A system can finish comparing the options while I'm still working out which question I meant to ask.
