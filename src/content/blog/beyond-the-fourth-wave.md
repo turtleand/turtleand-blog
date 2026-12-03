@@ -10,12 +10,12 @@ tags:
   - reflection
   - growth
 description: "Turtleand sees breakers ahead of his raft. A voice-controlled home offers another way to ask what changes just outside our field of view."
-ogImage: /assets/images/fourth-wave-first-breaker.png
+ogImage: /assets/images/fourth-wave-raft-paddle.png
 ---
 
 _Finding Our Footing with AI, Part One of Four_
 
-![Turtleand braces on a rope-lashed raft and paddles toward the first breaker, with the island behind him.](/assets/images/fourth-wave-first-breaker.png)
+![Turtleand crouches low on his raft, one forepaw on a wooden paddle supported by an oarlock, as a wave rises ahead.](/assets/images/fourth-wave-raft-paddle.png)
 
 The first wave lifted the raft while Turtleand still had one foot in the sand. He scrambled aboard and dug the paddle in. By the time the second wave reached him, he knew to meet it head-on. The third caught him from the side. When he came up for air, the raft was a paddle's length away and moving faster than he could swim.
 
