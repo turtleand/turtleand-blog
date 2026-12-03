@@ -31,4 +31,6 @@ Turtleand got the bow around in time for the fourth wave. The raft climbed, tipp
 
 ![From his raft, Turtleand looks ahead at rows of taller waves rising on the horizon.](/assets/images/fourth-wave-horizon.png)
 
+Turtleand tried to follow one ridge of white water to its end. It slipped past the raft, crossed a swell coming from the side, and carried on toward open sea. By then, the water under his feet was rising again. He wondered when he’d started picturing the changes AI would bring as things he could watch for on the horizon. For a long moment he stood with the paddle resting across his knees, watching the sea answer from everywhere at once.
+
 ![From high above Turtleand's raft, tall breakers cross at different angles. Some approach the raft while others roll away across open water.](/assets/images/fourth-wave-crossing-sea.webp)
