@@ -10,9 +10,12 @@ tags:
   - human-agency
   - reflection
 description: "A sidewalk can still reach a shop after the walk becomes impractical. Could the same thing happen to our freedom to work without AI?"
+ogImage: /assets/images/slow-way-service-counter.png
 ---
 
 _Finding Our Footing with AI, Part Four of Four. [Read Part Three.](/posts/hands-on-the-wheel/)_
+
+![Turtleand studies the hours posted at a shuttered service counter while a row of self-service kiosks stands open.](/assets/images/slow-way-service-counter.png)
 
 Imagine the shop near work moves across town. The sidewalk goes all the way to the new door. On a map, I can still walk there. On my lunch break, I can get there or I can get back. I no longer have time to do both.
 
