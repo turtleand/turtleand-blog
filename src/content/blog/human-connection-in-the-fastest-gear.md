@@ -3,14 +3,17 @@ author: Turtleand
 pubDatetime: 2026-12-05T17:00:00Z
 title: "Human Connection in the Fastest Gear"
 slug: human-connection-in-the-fastest-gear
-featured: false
-draft: true
+featured: true
+draft: false
 tags:
   - AI
   - human-agency
   - reflection
 description: "Working with AI has changed when I turn to a colleague, how I ask for help, and what I make time to talk about with the people around me."
+ogImage: /assets/images/human-connection-the-wider-table.jpg
 ---
+
+![Turtleand and three people listen to one another around a wooden table over tea.](/assets/images/human-connection-the-wider-table.jpg)
 
 Working with AI feels like riding a bicycle in its fastest gear. I can go from a question to an experiment while the thought is still fresh. Then I send a message to a colleague and catch myself thinking that tomorrow is a long time to wait for a reply. My colleague's pace is familiar. What's changed is how quickly I've come to expect an answer.
 
