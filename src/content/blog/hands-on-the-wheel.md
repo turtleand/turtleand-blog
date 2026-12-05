@@ -10,12 +10,12 @@ tags:
   - human-agency
   - reflection
 description: "I want to set the pace when I work with AI. Sometimes I need it to act, sometimes to help me explore, and sometimes to listen while I think."
-ogImage: /assets/images/hands-on-the-wheel-microcar.png
+ogImage: /assets/images/hands-on-the-wheel-windshield.jpg
 ---
 
 _Finding Our Footing with AI, Part Three of Four. [Read Part Two.](/posts/who-sets-the-pace/)_
 
-![Side view of Turtleand at a small steering wheel, with a clear canopy arching over his shell and the motor behind him.](/assets/images/hands-on-the-wheel-microcar.png)
+![Through the curved windshield of a teal car, Turtleand looks ahead with both forepaws resting on the steering wheel.](/assets/images/hands-on-the-wheel-windshield.jpg)
 
 I can turn a steering wheel gently while the engine runs fast. The machinery carries that small movement to the front wheels. I feel the resistance of the road through my hands as the car responds. I can set a direction, feel its effect, and adjust. I want that same freedom when I work with AI.
 
