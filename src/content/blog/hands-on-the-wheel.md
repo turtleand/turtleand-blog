@@ -9,7 +9,7 @@ tags:
   - AI
   - human-agency
   - reflection
-description: "I can leave the drawing to AI and still take my time discovering which boat belongs in the story."
+description: "I want to set the pace when I work with AI. Sometimes I need it to act, sometimes to help me explore, and sometimes to listen while I think."
 ogImage: /assets/images/hands-on-the-wheel-microcar.png
 ---
 
@@ -17,12 +17,12 @@ _Finding Our Footing with AI, Part Three of Four. [Read Part Two.](/posts/who-se
 
 ![Side view of Turtleand at a small steering wheel, with a clear canopy arching over his shell and the motor behind him.](/assets/images/hands-on-the-wheel-microcar.png)
 
-I like how slowly I can turn a steering wheel while the engine is running fast. I'd like that same freedom when I work with AI.
+I can turn a steering wheel gently while the engine runs fast. The machinery carries that small movement to the front wheels. I feel the resistance of the road through my hands as the car responds. I can set a direction, feel its effect, and adjust. I want that same freedom when I work with AI.
 
-I was making a comic about AI and asked for several versions of a boat at sea. I gave the direction and let AI do the drawing. One boat had a red sail. I kept coming back to it. I liked the way it leaned into the wind, but the waves could have come from any sailing story.
+In **execution**, I know what I want to do. I set the direction and let AI carry out the work. It can handle the details at speed. I need to see what changed as a result, so I can decide whether to keep going or change course.
 
-While I'm looking, there's useful work an assistant could do. It could keep that drawing handy, pick out the other one I liked, and prepare two versions with the same red sail in different seas. When I'm ready, I'd like to put them side by side.
+In **discovery**, I'm still finding my direction. I lead the exploration. AI can work quietly in the background and have things ready when I need them. I can invite it to ask a question or give me feedback. A risk I might otherwise miss is a good reason for it to speak up on its own.
 
-Sometimes I need to hear myself say an idea before I know what I mean. The waves could look digital. Would that be enough? Saying it aloud, I realized I wanted the boat itself to feel like a little programming bot. What if its sail were a window it could drag smaller in a gust? Here I want a rubber duck that can listen, remind me where I started, and answer when I ask. I like coming up with my own questions.
+In **reflection**, AI is my rubber duck. I think out loud and ask my own questions. It listens. When I ask, it can answer or reflect a thought back to me. Sometimes hearing my own words again is how I discover what I mean.
 
-I'd like to be able to say, “Try that boat,” see it on the water, and pick up my thought where I left it. Drawing the next version can be quick. I get to decide how long I spend looking.
+A good interface lets me move among all three at my own pace. The work can happen quickly. I can take the time I need with what comes next.
