@@ -9,21 +9,19 @@ tags:
   - AI
   - human-agency
   - reflection
-description: "AI lets me move as soon as I have a question. Five small changes help me keep other people in the ride."
+description: "Working with AI has changed when I turn to a colleague, how I ask for help, and what I make time to talk about with the people around me."
 ---
 
-Working with AI feels like riding a bicycle in its fastest gear. I can go from a question to an experiment while the thought is still fresh. Then I send a message to someone and catch myself thinking that tomorrow is a long time to wait for a reply. Yesterday, tomorrow would have seemed perfectly reasonable.
+Working with AI feels like riding a bicycle in its fastest gear. I can go from a question to an experiment while the thought is still fresh. Then I send a message to a colleague and catch myself thinking that tomorrow is a long time to wait for a reply. My colleague's pace is familiar. What's changed is how quickly I've come to expect an answer.
 
-I want to keep that speed. I also miss hearing how other people arrive at a decision. Here are five changes that make room for both.
+I want to keep that speed. I also miss hearing how the people I work with arrive at a decision.
 
-1. **Notice when I want a person.** If I need the steps for planning a trip, AI is a good place to start. If an old friend just came back from that city, I want to hear which street they went back to on their last evening. I can ask them that today, while I'm thinking of them. Once I have the itinerary, the excuse to get in touch tends to disappear.
+1. **Who has the context?** Before I ask a colleague how to do something, I look at what I already know about the task. Do I have enough context to work through it with AI? Sometimes I do. Other times, someone on the team knows a part of the story I'm missing. That's a good reason to ask them directly.
 
-2. **Do enough homework to bring a real question.** Someone learning to code could ask AI to explain a loop, write a small one alone, and check the result. Then they could show another programmer the line that still surprises them. As the person on the other end, I can make time for a question like that more easily than I can promise to teach a whole course.
+2. **Find the point where I'm stuck.** Once I have enough to begin, I try the work myself. I can use AI to dig deeper and check whether its suggestions hold up. If I get stuck, I can tell a colleague what I tried, what happened, and which part I still don't understand. That gives us a place to start.
 
-3. **Let a reply take its time.** Send the few lines and a question. Keep working on another part. When the reply comes, try the suggestion and tell the person what happened. I like this rhythm because both people get to choose when they have the attention to give.
+3. **Let a reply take its time.** I leave that question in a short message my colleague can pick up when they have time to think. I can keep working on something else. When they reply, I try their suggestion and let them know how it went.
 
-4. **Spend some of the time while it's being saved.** I already give agents work they can do while I'm out. Before meeting a friend, I can set one to compare two options and ask it to stop there. My part is to read the comparison when I return. The hour in between is ours.
+4. **Let work continue while we talk.** Sometimes we need to think something through together, in real time. Before we talk, I can give an AI agent a separate task it can carry on its own. I'll check the result afterward. While my colleague is talking, I can listen.
 
-5. **Talk about what is changing for each of us.** I worry about keeping up. Someone in another line of work might be worried about a different thing entirely. We can share an opportunity or help each other learn one skill. Sometimes the kindest thing either of us can suggest is another ride together next week.
-
-Of those five, the easiest for me to try today is the third. There's usually someone whose opinion I'd like. There's rarely a good reason they have to give it to me this afternoon.
+5. **Make time to hear how we're doing.** I want to have this conversation with people at work and outside it, with colleagues, friends, and family. What are they worried about lately? What am I finding hard? We're living through the same changes, and they reach each of us differently. Sharing what we're going through can help us see where we can lend a hand. Some days what we'd both most enjoy is a little time off together.
