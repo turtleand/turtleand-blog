@@ -3,7 +3,7 @@ author: Turtleand
 pubDatetime: 2026-11-14T09:01:00Z
 title: "Keep Your Footing Under Pressure"
 slug: keeping-your-footing-under-pressure
-featured: true
+featured: false
 draft: false
 tags:
   - reflection
