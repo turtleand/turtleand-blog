@@ -25,4 +25,4 @@ In **discovery**, I'm still finding my direction. I lead the exploration. AI can
 
 In **reflection**, AI is my rubber duck. I think out loud and ask my own questions. It listens. When I ask, it can answer or reflect a thought back to me. Sometimes hearing my own words again is how I discover what I mean.
 
-A good interface lets me move among all three at my own pace. The work can happen quickly. I can take the time I need with what comes next.
+A good interface lets me move among all three at my own pace. I’m the fragile part at the center, and AI can absorb some of the pressure before it reaches me. The work can happen quickly.
