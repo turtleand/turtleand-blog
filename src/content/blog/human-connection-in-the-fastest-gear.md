@@ -10,10 +10,10 @@ tags:
   - human-agency
   - reflection
 description: "Working with AI has changed when I turn to a colleague, how I ask for help, and what I make time to talk about with the people around me."
-ogImage: /assets/images/human-connection-the-wider-table.jpg
+ogImage: /assets/images/human-connection-while-we-talk.jpg
 ---
 
-![Turtleand and three people listen to one another around a wooden table over tea.](/assets/images/human-connection-the-wider-table.jpg)
+![Turtleand listens to a colleague at a workbench while a plotter draws a turquoise line behind them.](/assets/images/human-connection-while-we-talk.jpg)
 
 Working with AI feels like riding a bicycle in its fastest gear. I can go from a question to an experiment while the thought is still fresh. Then I send a message to a colleague and catch myself thinking that tomorrow is a long time to wait for a reply. My colleague's pace is familiar. What's changed is how quickly I've come to expect an answer.
 
