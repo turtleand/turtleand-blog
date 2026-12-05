@@ -6,7 +6,7 @@
 
 # Hands on the Wheel
 
-> A route can be ready in seconds. A passenger may need a different entrance. What should an AI interface give us time to notice?
+> I can leave the drawing to AI and still take my time discovering which boat belongs in the story.
 
 Published: 2026-12-02T15:02:00Z
 URL: https://growth.turtleand.com/posts/hands-on-the-wheel/
@@ -15,15 +15,15 @@ _Finding Our Footing with AI, Part Three of Four. [Read Part Two.](/posts/who-se
 
 ![Side view of Turtleand at a small steering wheel, with a clear canopy arching over his shell and the motor behind him.](/assets/images/hands-on-the-wheel-microcar.png)
 
-An engine can turn thousands of times a minute while the driver's hands move a few inches. I like that about a steering wheel. I can take a corner at a pace that feels comfortable for the person sitting beside me.
+I like how slowly I can turn a steering wheel while the engine is running fast. I'd like that same freedom when I work with AI.
 
-I'd like that same freedom when I work with AI. A system can finish comparing the options while I'm still working out which question I meant to ask.
+I was making a comic about AI and asked for several versions of a boat at sea. I gave the direction and let AI do the drawing. One boat had a red sail. I kept coming back to it. I liked the way it leaned into the wind, but the waves could have come from any sailing story.
 
-Imagine driving a passenger to an appointment. In seconds, the route planner has compared a dozen ways across town. The quickest one brings you to the front door. Only when you pull up do you see the stairs. Your passenger needs the level entrance around the back. The map has measured the drive accurately. The appointment still feels a long way off.
+While I'm looking, there's useful work an assistant could do. It could keep that drawing handy, pick out the other one I liked, and prepare two versions with the same red sail in different seas. When I'm ready, I'd like to put them side by side.
 
-Now imagine that, before you set off, the planner shows you where each route leaves the passenger. You can see the steps at the front and the ramp behind the building. There's time to turn to the person beside you and ask which entrance works for them. One answer settles a question that another hundred route calculations could leave open.
+Sometimes I need to hear myself say an idea before I know what I mean. The waves could look digital. Would that be enough? Saying it aloud, I realized I wanted the boat itself to feel like a little programming bot. What if its sail were a window it could drag smaller in a gust? Here I want a rubber duck that can listen, remind me where I started, and answer when I ask. I like coming up with my own questions.
 
-That's what I want from an AI interface. Show me the detail that could change my decision. Let me ask about it, change direction, or stop. The system can do its work in seconds. I would like to keep the minute it saved for the conversation in the car.
+I'd like to be able to say, “Try that boat,” see it on the water, and pick up my thought where I left it. Drawing the next version can be quick. I get to decide how long I spend looking.
 
 ---
 
