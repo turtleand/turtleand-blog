@@ -10,3 +10,5 @@
 
 # WordPress bot probes — silently send to homepage
 /wp-json/  /  301
+
+/assets/images/fourth-wave-first-breaker.png  /assets/images/fourth-wave-raft-paddle.png  301
